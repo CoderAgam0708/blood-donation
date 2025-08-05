@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood donation </title>
+    <style>
+        body{
+            font-family: 'Comic Neue ', cursive;
+            display: flex;
+            justify-content: center;
+            height: 95vh;
+        }
+        .container{
+            background-color: #ffe6e6 ;
+            width: 360px;
+            border-radius: 25px;
+            padding: 40px 50px;
+border: 5px dashed red;
+
+        }
+        h2{
+            text-align: center;
+            margin-bottom: 28px;
+        }
+        label{
+            color: red;
+            display: block;
+            margin-top: 15px;
+            font-weight: bolder;
+        }
+        input,select{
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px solid blue;
+        }
+        button{
+            background-color: lightgreen;
+            color: blue;
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+       <div class="heart-icon"> </div>
+     
+      <h2>Blood Donation Form</h2>
+<form action="">
+    <label >Your Name</label>
+<input type="text" placeholder="Enter Your Name" required >
+<br>
+<label>Your Age</label>
+<input type="number"placeholder= "enter your Age">
+<br>
+<label >blood groop</label>
+<select name="" id="">
+    <option value="">Select</option>
+    <option value="">A+</option>
+    <option value="">A-</option>
+    <option value="">B+</option>
+    <option value="">b-</option>
+    <option value="">Ab+</option>
+    <option value="">Ab-</option>
+    <option value="">o+</option>
+    <option value="">o-</option>
+</select> 
+<br>
+<label >school Name </label>
+<input type="text"required >
+<br>
+ <label >Message</label>
+<input type="text"required >
+<br>
+
+    <button type="submit">submit</button>
+    <button type="reset">reset</button>
+
+</form>
+
+
+    </div>
+</body>
+</html>
